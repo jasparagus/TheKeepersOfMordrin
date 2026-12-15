@@ -106,7 +106,7 @@ Images of the characters from the story
 
 ## Output Folders
 
-These are the home folders for the various output materials, such as chapter text and outlines, corresponding to the various targeted adaptations. By co-locating compiled outputs (`.pdf`) and chapter-specific inline illustration images (`.png`) along with the raw text (`.md`), we prevent relative linking issues and keep assets logically grouped within their respective adaptation folders.
+These are the home folders for the various output materials, such as chapter text and outlines, corresponding to the various targeted adaptations. By co-locating compiled outputs (`.pdf`, `.epub`) and chapter-specific inline illustration images (`.png`) along with the raw text (`.md`), we prevent relative linking issues and keep assets logically grouped within their respective adaptation folders.
 
 The three subfolders correspond to the 3 adaptations:
 
@@ -119,7 +119,7 @@ Each folder will use a standardized naming scheme to ensure natural sorting and 
 ### Standardized Naming Scheme And Contents
 
 **Markdown Format:** `{BookNo}_{ShortTitle}_{ComponentNo}. {ComponentName}.md`
-**Compiled PDF Format:** `{BookNo}_{ShortTitle}_[Full Book Title].pdf` (e.g., `01_TKoM_00_The Keepers of Mordrin.pdf`)
+**Compiled Book Formats:** `{BookNo}_{ShortTitle}_00_[Full_Book_Title].{pdf,epub}` (e.g., `01_TKoM_00_The_Keepers_of_Mordrin.pdf` and `01_TKoM_00_The_Keepers_of_Mordrin.epub`)
 **Inline Image Format (Chapterbook):** `{BookNo}_{ShortTitle}_{ComponentNo}. {ComponentName}.{ImageNumber}.png` (e.g., `01_TKoM_01. Chapter 1.1.png`)
 **Inline Image Format (Picturebook):** `{BookNo}_{ShortTitle}_s{SpreadNumber}.png` (e.g., `01_KoboldCaper_s1.png`)
 

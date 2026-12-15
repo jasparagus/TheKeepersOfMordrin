@@ -14,8 +14,8 @@ else
     PYTHON_BIN="python3"
 fi
 
-# Auto-create Helpers/.venv and install requirements.txt if fpdf2 is missing
-if ! "$PYTHON_BIN" -c "import fpdf" >/dev/null 2>&1; then
+# Auto-create Helpers/.venv and install requirements.txt if dependencies are missing
+if ! "$PYTHON_BIN" -c "import fpdf, PIL" >/dev/null 2>&1; then
     echo "Setting up local Python environment in Helpers/.venv..."
     python3 -m venv "$SCRIPT_DIR/.venv"
     PYTHON_BIN="$SCRIPT_DIR/.venv/bin/python"
@@ -23,7 +23,7 @@ if ! "$PYTHON_BIN" -c "import fpdf" >/dev/null 2>&1; then
     "$PYTHON_BIN" -m pip install -r "$SCRIPT_DIR/requirements.txt"
 fi
 
-"$PYTHON_BIN" "$SCRIPT_DIR/generate_pdf.py" "$@"
+"$PYTHON_BIN" "$SCRIPT_DIR/generate_book.py" "$@"
 
 echo ""
 read -rp "Press Enter to close..."

@@ -1,4 +1,6 @@
 /Archive*
 /Reference Materials
 */.venv/*
+__pycache__/
+*.pyc
 *.kate-swp
