@@ -34,7 +34,7 @@ When including characters in Chapterbook scenes, render them with clean, approac
 * **CARYNDAL**: Male half-elf with pointed ears, short solid-black hair, and a neatly trimmed dark beard, wearing fantasy shoulder armor (pauldrons), breastplate, and bracers, and carrying a lute.
 
 ## Subject Selection & Composition Guidelines (AI-Aware Best Practices)
-To maximize visual consistency across books and minimize AI generation artifacts (such as shifting facial features, mismatched outfits, or tangled multi-character poses), select and compose Chapterbook illustrations according to the following hierarchy:
+To maximize visual consistency across books and minimize AI generation artifacts (such as shifting facial features, mismatched outfits, tangled multi-character poses, or uncanny-valley issues), select and compose Chapterbook illustrations according to the following hierarchy:
 
 1. **Prefer Evocative Single-Item or Close-Up Spot Vignettes (Highest Priority):**
    - Whenever a scene can be represented by an iconic object, symbol, or tight close-up action, choose that over a full group scene (e.g., *a close-up of a single hand scorching a raven emblem onto parchment beside a jar of pickled eggs*, *a sword driven into turf*, *a shattered staff and crystal*, or *three ancient dwarven tomes on a stone pedestal*).
