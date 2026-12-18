@@ -1,0 +1,15 @@
+Current State of Book 1
+Chapters 1–7: Complete and verified (21/21 images on disk and embedded).
+Chapters 8–10: Existing images are cleanly renumbered (08.1 → 01_TKoM_08.3.png, 09.1 → 01_TKoM_09.3.png), and the 5 new embeds are placed in Chapter 8, Chapter 9, and Chapter 10, waiting on these 5 files:
+01_TKoM_08.1.png — Audrin's staff smashing the Shard
+01_TKoM_08.2.png — Unarmed Szeth charging headfirst into the storm
+01_TKoM_09.1.png — Beastslayer in the mud at Kazgoroth's clawed feet
+01_TKoM_09.2.png — Aknemeia's magical fire dragon swooping at Kazgoroth
+01_TKoM_10.3.png — Rear view of the four friends (with Aknemeia in her full black cloak and Mordrin on the railing) looking over the moonlit city
+How would you like to proceed?
+Leave the embeds in place and finish automatically after reset: I can set a one-shot timer for ~4h 30m (or you can use /schedule / ping me back after 12:45 AM) to generate, inspect, convert, and place the final 5 PNGs.
+Temporarily remove the 5 pending embeds if you want to build a PDF right now without missing-image warnings, and add them back once the quota resets.
+
+
+Next after that:
+generate the three illustrations for Chapter 3 (02_LmSh_03.1.png, 02_LmSh_03.2.png, 02_LmSh_03.3.png), and then finalize LmSh Ch 3.
