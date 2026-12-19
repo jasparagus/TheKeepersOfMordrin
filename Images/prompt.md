@@ -49,6 +49,24 @@ To maximize visual consistency across books and minimize AI generation artifacts
 5. **Avoid In-Image Text:**
    - Do not prompt for readable signs, banners, or book titles inside interior vignettes; rely on visual icons instead (e.g., a painted egg sign rather than the words *"The Pickled Egg"*).
 
+## Generation Workflow & Quota-Conservation Best Practices
+Image generation quotas are primarily consumed **per generation call** rather than scaling down with output resolution. To avoid exhausting quota mid-batch before any single image is finalized, follow this workflow:
+
+1. **Generate in Series, Not in Parallel:**
+   - Work on **one illustration at a time** from prompt to approval before starting the next. Launching parallel image-generation tasks multiplies concurrent calls and risks exhausting quota halfway through multiple unfinished images.
+2. **Single-Pass First — Show Attempt 1 Before Refining:**
+   - Generate **one attempt per image** and present it to the user for review before spending additional quota on refinement passes.
+   - Only auto-retry without asking if Attempt 1 has an unusable defect (e.g., broken anatomy, wrong subject, or major style break). Minor imperfections are often acceptable as-is or fixable locally.
+3. **Use Local Post-Processing Instead of AI Re-Runs (Zero Quota):**
+   - Handle deterministic fixes locally with Python (`PIL`) or ImageMagick rather than re-calling the image generator:
+     - Stripping accidental color smudges/tints by converting to true monochrome grayscale (`L` mode).
+     - Snapping near-white margins to pure `#FFFFFF`.
+     - Horizontal flips (e.g., mirroring an illustration so framing elements don't echo a nearby page), cropping, resizing, or light contrast adjustments.
+4. **Prevent Reference Echo Across Same-Chapter Images:**
+   - When passing an existing illustration as a style reference, choose a neutral reference from a **different chapter** (such as `01_TKoM_05.2.png`) rather than another scene in the same chapter, so background elements (trees, furniture, foliage) aren't accidentally cloned across adjacent pages.
+5. **Front-Load Clarifications & Keep Prompts Simple:**
+   - Clarify character details, pose, and framing *before* generating, and keep compositions aligned with the AI-Aware Composition Guidelines above to maximize first-shot success rate.
+
 ## Chapterbook Vignette Templates (Ordered by Preference)
 
 ### 1. Iconic Object / Close-Up Spot Vignette (Preferred)
